@@ -1,3 +1,5 @@
+# HPA automatically adjusts the number of replicas based on metrics (e.g., CPU, memory).
+
 # Below HPA will autoscale the pods based on the CPU resource metrics
 
 apiVersion: autoscaling/v2
